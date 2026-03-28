@@ -14,21 +14,6 @@ export default function Navbar({ activeSection, onNav }) {
       backdropFilter: "blur(16px)",
       borderBottom:   "1px solid #222",
     }}>
-      <button
-        onClick={() => onNav("hero")}
-        style={{
-          fontFamily:    "'Syne', sans-serif",
-          fontWeight:    800,
-          fontSize:      "1.1rem",
-          letterSpacing: "0.05em",
-          color:         "#f0ece4",
-          background:    "none",
-          border:        "none",
-          cursor:        "pointer",
-        }}
-      >
-        A<span style={{ color: "#ff5f2e" }}>.</span>TX
-      </button>
 
       <ul style={{ display: "flex", gap: "2.2rem", listStyle: "none" }}>
         {NAV_LINKS.map(({ id, label }) => (

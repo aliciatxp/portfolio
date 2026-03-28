@@ -91,7 +91,7 @@ export const PROJECTS = [
     shortDesc:
       "End-to-end ML pipeline predicting credit card approvals with SMOTE-NC oversampling, PCA, and multiple classifiers optimised for recall via GridSearchCV with LIME interpretability.",
     fullDesc:
-      "The raw dataset is heavily imbalanced, so SMOTE-NC was used to synthesise minority class samples before training — preserving both continuous and categorical feature distributions. Features were transformed with one-hot and ordinal encoding, then reduced with PCA to address multicollinearity. Three classifiers were benchmarked — Logistic Regression, Decision Tree, and Random Forest — each tuned with GridSearchCV optimising for recall, since false negatives (wrongly rejecting applicants) carry higher real-world cost. LIME was used post-hoc to explain individual predictions, making the model's decisions interpretable rather than a black box. The trained model is deployed as an interactive Streamlit app — try it live with the Streamlit button below :)",
+      "The raw dataset is heavily imbalanced, so SMOTE-NC was used to synthesise minority class samples before training — preserving both continuous and categorical feature distributions. Features were transformed with one-hot and ordinal encoding, then reduced with PCA to address multicollinearity. Three classifiers were benchmarked — Logistic Regression, Decision Tree, and Random Forest — each tuned with GridSearchCV optimising for recall, since false negatives (wrongly rejecting applicants) carry higher real-world cost. LIME was used post-hoc to explain individual predictions, making the model's decisions interpretable rather than a black box. The trained model is deployed as an interactive Streamlit app — try it live with the Streamlit live demo below :)",
     tech: ["Python", "scikit-learn", "SMOTE-NC", "PCA", "GridSearchCV", "LIME", "Streamlit"],
     color: "var(--accent2)",
     pillBg: "rgba(255,209,102,0.1)",
@@ -102,6 +102,7 @@ export const PROJECTS = [
       { type: "streamlit", label: "Streamlit", url: "https://credit-card-approval-aliciatxp.streamlit.app/" },
     ],
     images: [],
+    demo: "https://credit-card-approval-aliciatxp.streamlit.app/?embed=true",
   },
   {
     id: "03",

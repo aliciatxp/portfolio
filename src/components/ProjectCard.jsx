@@ -132,6 +132,26 @@ function ProjectModal({ project, onClose }) {
             ))}
           </div>
 
+          {/* Embedded demo */}
+          {project.demo && (
+            <div>
+              <div style={{ fontFamily:"'DM Mono', monospace", fontSize:"0.62rem", letterSpacing:"0.18em", textTransform:"uppercase", color:"#7a7570", marginBottom:"1rem" }}>
+                Live Demo
+              </div>
+              <iframe
+                src={project.demo}
+                style={{
+                  width: "100%",
+                  height: "600px",
+                  border: `1px solid ${hex}30`,
+                  borderRadius: "4px",
+                  display: "block",
+                }}
+                allow="fullscreen"
+              />
+            </div>
+          )}
+
           {/* Screenshots */}
           {project.images.length > 0 && (
             <div>
