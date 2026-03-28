@@ -59,27 +59,27 @@ export const PROJECTS = [
       {
         label: "Dashboard",
         description: "AI-Powered Knowledge Graph admin dashboard overview",
-        src: "/images/projects/dashboard.png",
+        src: "./images/projects/dashboard.png",
       },
       {
         label: "Interactive Graph",
         description: "Knowledge graph view of Modules / Students / Staff",
-        src: "/images/projects/interactive-graph.png",
+        src: "./images/projects/interactive-graph.png",
       },
       {
         label: "Job Recommendation",
         description: "Job recommendation engine page",
-        src: "/images/projects/job-recommendation.png",
+        src: "./images/projects/job-recommendation.png",
       },
       {
         label: "RAG Query Engine",
         description: "Natural language query interface",
-        src: "/images/projects/rag-query.png",
+        src: "./images/projects/rag-query.png",
       },
       {
         label: "Flowchart",
         description: "Job recommendation engine architecture flowchart",
-        src: "/images/projects/flowchart.png",
+        src: "./images/projects/flowchart.png",
       },
     ],
     highlight: true,
@@ -120,7 +120,18 @@ export const PROJECTS = [
     links: [
       { type: "github", label: "GitHub", url: "https://github.com/aliciatxp/pokemon-pipeline" },
     ],
-    images: [],
+    images: [
+      {
+        label: "Before — Japanese Receipt",
+        description: "Raw order receipt scraped from Japanese e-commerce site",
+        src: "./images/projects/pkm-before.jpg",
+      },
+      {
+        label: "After — Google Sheet",
+        description: "Translated, converted, and logged automatically to Google Sheets",
+        src: "./images/projects/pkm-after.jpg",
+      },
+    ],
   },
 ];
 
